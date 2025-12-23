@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Oluwakemi 👋
 
-<!--
-**Oluwakemilola/Oluwakemilola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring **Backend Developer** in training, building **REST APIs** and backend systems using **Node.js, Express, and MongoDB**.
 
-Here are some ideas to get you started:
+🔧 Tech Stack
+- JavaScript (ES6+)
+- Node.js, Express
+- REST APIs
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Current Focus
+- API design and documentation (**Swagger**)
+- Authentication & Authorization
+- Real-world backend projects
+
+🔗 Connect with Me
+- **LinkedIn:** [Oluwakemi Adeosun](https://www.linkedin.com/in/oluwakemiadeosun)  
+- **Medium:** [@beloveth021](https://medium.com/@beloveth021)## Hi there 👋
